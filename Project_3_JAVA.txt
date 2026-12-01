@@ -24,10 +24,11 @@ public class NumberGuessGame{
         System.out.println("Correct!");
         System.out.println("Total Attempts made:"+ attempts);
       }
+      if(attempts>7){
+        System.out.println("All Attempts lost.You Lose!!!");
+        break;
+      }
     }while(guess!=num);
-    if(attempts>7){
-      System.out.println("You Lose!!!");
-    }
     sc.close();
   }
 }
