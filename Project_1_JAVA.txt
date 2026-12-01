@@ -1,0 +1,52 @@
+class Student{
+    int Rollno;
+    String Name;
+    double Marks;
+
+
+Student(int Rollno, String Name, double Marks){
+    this.Rollno=Rollno;
+    this.Name=Name;
+    this.Marks=Marks;
+}
+    void Display(){
+        System.out.println("Roll no:"+Rollno);
+        System.out.println("Name:"+Name);
+        System.out.println("Marks:"+Marks);
+        if(Marks>=90){
+            System.out.println("A+ Grade");
+        }
+        else if(Marks>=80){
+            System.out.println("B Grade");
+        }
+        else if(Marks>=60){
+            System.out.println("C Grade");
+        }
+        else if(Marks>=40){
+            System.out.println("D Grade");
+        }
+        else{
+          System.out.println("Fail");
+        }
+        System.out.println("Next Entry\n");
+        
+    }
+}
+
+public class Demo {
+    public static void main(String[] args){
+        Student[] s =new Student[5];
+        s[0]= new  Student(101,"Sofia",95.5);
+        s[1]= new  Student(102,"Ritik",65.4);
+        s[2]= new  Student(103,"Kashish",80.5);
+        s[3]= new  Student(104,"Naman",40.5);
+        s[4]= new  Student(105,"Ishita",33.0);
+
+        System.out.println("Student Management System");
+        System.out.println("---------------------------");
+
+        for (int i=0;i<=s.length-1;i++){
+            s[i].Display();
+        }
+    }
+}
